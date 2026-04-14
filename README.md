@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi there, I'm Charlie Barwick 👋
 
+First year Motorsport Engineering student wiith an interest in performance and race engineering.
+
+### Skills
+- MATLAB - data analysis and lap time simulation
+- Python - data acquisition using FastF1
+- CAD
+- Vehicle Dynamics Simulation using IPG LTS
+
+### Projects
+- F1 Telemetry Analysis - real F1 data visualised in MATLAB
 <!--
 **19306498-del/19306498-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
