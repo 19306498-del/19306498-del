@@ -5,7 +5,6 @@ First year Motorsport Engineering student wiith an interest in performance and r
 ### Skills
 - MATLAB - data analysis and lap time simulation
 - Python - data acquisition using FastF1
-- CAD
 - Vehicle Dynamics Simulation using IPG LTS
 
 ### Projects
