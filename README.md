@@ -12,6 +12,7 @@ First year Motorsport Engineering student wiith an interest in performance and r
 - #2 F1 Telemetry Analysis - real F1 data visualised in MATLAB - Austrian GP 2026
 - #3 F1 Telemetry Analysis - real F1 data visualised in MATLAB - British GP 2026
 - #4 Pitstop Strategy - finding the optimal strategy
+- #5 F1 Telemetry Analysis - real F1 data visualised in MATLAB - Hungarian GP 2026
 <!--
 **19306498-del/19306498-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
